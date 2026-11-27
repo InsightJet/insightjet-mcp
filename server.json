@@ -3,7 +3,7 @@
   "name": "ai.insightjet/insightjet",
   "title": "InsightJet",
   "description": "Find UI bugs, verify fixes and run tests on your web app from your AI coding agent.",
-  "version": "1.18.1",
+  "version": "1.20.0",
   "websiteUrl": "https://insightjet.ai",
   "repository": {
     "url": "https://github.com/InsightJet/insightjet-mcp",
@@ -13,7 +13,9 @@
     {
       "src": "https://insightjet.ai/favicon.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [

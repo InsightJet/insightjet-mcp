@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "insightjet",
-  "version": "1.18.1",
+  "version": "1.20.0",
   "description": "Find UI bugs, verify fixes and run tests on your web app from your AI coding agent.",
   "author": {
     "name": "InsightJet",
@@ -10,5 +10,13 @@
   "homepage": "https://insightjet.ai",
   "repository": "https://github.com/InsightJet/insightjet-mcp",
   "license": "Proprietary",
-  "keywords": ["mcp", "testing", "qa", "playwright", "ui-testing", "bug-verification", "tickets"]
+  "keywords": [
+    "mcp",
+    "testing",
+    "qa",
+    "playwright",
+    "ui-testing",
+    "bug-verification",
+    "tickets"
+  ]
 }
