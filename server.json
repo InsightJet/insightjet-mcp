@@ -3,7 +3,7 @@
   "name": "ai.insightjet/insightjet",
   "title": "InsightJet",
   "description": "Find UI bugs, verify fixes and run tests on your web app from your AI coding agent.",
-  "version": "1.22.0",
+  "version": "1.34.0",
   "websiteUrl": "https://insightjet.ai",
   "repository": {
     "url": "https://github.com/InsightJet/insightjet-mcp",
@@ -25,7 +25,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. \"Bearer <your InsightJet API key>\" from Settings. Leave it out to sign in through the browser instead.",
+          "description": "Optional. \"Bearer <your InsightJet assistant key, starting mcp_>\" from Settings → Integrations → AI assistants (MCP). Leave it out to sign in through the browser instead.",
           "isRequired": false,
           "isSecret": true
         }
